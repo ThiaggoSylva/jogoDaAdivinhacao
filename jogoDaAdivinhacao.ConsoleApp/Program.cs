@@ -38,7 +38,7 @@ Console.WriteLine("--------------------------");
 Console.WriteLine("Deseja Continuar? (S/N)");
 string? opcaoContinuar = Console.ReadLine();
 
-if(opcaoContinuar.ToUpper() != "S")
+if(opcaoContinuar!.ToUpper() != "S")
     {
         break;
     }
