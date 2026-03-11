@@ -1,5 +1,4 @@
-﻿using System.Security.Cryptography; // biblioteca padrão do sistema relacionada a criptografia
-
+﻿using System.Security.Cryptography; 
 while (true == true)
 {
     int[] numerosDigitados = new int[100];
